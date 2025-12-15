@@ -1,0 +1,11 @@
+You are given two product page contents.
+Determine whether they describe the SAME product.
+
+Return ONLY valid JSON:
+{{"label":"Match|No Match|General|Page Error","explanation":"one sentence"}}
+
+FLIX CONTENT:
+{flix_content}
+
+URL CONTENT:
+{url_content}
